@@ -1,0 +1,37 @@
+# LightRAG Core Dependencies
+lightrag-hku[api]
+asyncpg
+psycopg2-binary
+pgvector
+
+# Azure OpenAI
+openai
+
+# Web Framework
+fastapi
+uvicorn[standard]
+gunicorn
+
+# Environment & Configuration
+python-dotenv
+pydantic
+
+# Database & Storage
+asyncpg
+psycopg2-binary
+pgvector
+
+# Utilities
+aiofiles
+python-multipart
+passlib[bcrypt]
+PyJWT
+python-jose[cryptography]
+
+# Additional dependencies
+numpy
+pandas
+networkx
+tenacity
+tiktoken
+aiohttp
